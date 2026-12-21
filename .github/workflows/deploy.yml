@@ -16,7 +16,7 @@ jobs:
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ftp.excelenciadaruma.com.ar
-          username: github@excelenciadaruma.com.ar
+          username: alejandro@excelenciadaruma.com.ar
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
           security: loose
