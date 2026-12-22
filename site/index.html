@@ -387,6 +387,17 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 }
 @media(max-width:600px){nav{padding:0 1rem}.nb-s{display:none}.nb img{height:30px!important}.nc{padding:0.4rem 0.7rem;font-size:0.65rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+/* Sobre mí: texto a todo el ancho, en dos columnas */
+.sobre-inner{row-gap:3rem}
+.sobre-r>div{margin-bottom:0!important}
+.sobre-txt{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:6rem}
+.sobre-txt p{font-size:0.97rem;font-weight:300;color:rgba(247,245,240,0.75);line-height:1.9;margin-bottom:1.2rem}
+.sobre-txt .vals{grid-column:1/-1;margin-top:0.8rem}
+@media(min-width:901px){.sobre-txt .vals{flex-direction:row;justify-content:space-between;gap:1rem;border-top:1px solid rgba(255,255,255,0.07);border-bottom:1px solid rgba(255,255,255,0.07)}.sobre-txt .val{border:none}}
+@media(max-width:900px){.sobre-txt{grid-template-columns:1fr}}
+/* Pantallas medianas: menú completo y texto de portada sin pisar la foto */
+@media(min-width:901px){.hero-desc{max-width:min(520px,calc(50vw - 4rem))}}
+@media(min-width:901px) and (max-width:1200px){.subnav-inner{padding:0 1rem;gap:0;justify-content:space-between}.subnav-item{padding:0 0.6rem;font-size:0.66rem;letter-spacing:0.03em}}
 </style>
   <!-- Schema.org: ProfessionalService + FAQ -->
   <script type="application/ld+json">
@@ -581,9 +592,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
     </div>
     <div class="sobre-r">
       <div style="margin-bottom:1.8rem;border-radius:4px;overflow:hidden;position:relative"><img src="/img/sobre-vitolen.jpg" alt="Sesión de resolución de problemas — Vitolen" style="width:100%;height:auto;display:block;filter:brightness(0.9)"><div style="position:absolute;bottom:0;left:0;right:0;padding:0.8rem 1rem;background:linear-gradient(to top,rgba(23,35,45,0.7),transparent)"><p style="font-family:'Space Grotesk',sans-serif;font-size:0.6rem;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.5)">Sesión de resolución de problemas · Vitolen · Rafaela</p></div></div>
-      <p>Soy Ingeniero Industrial con más de 15 años en la industria. Pasé una década dentro de Toyota Argentina trabajando codo a codo con sectores de manufactura e ingeniería — con proyectos en Japón y Tailandia — antes de dedicarme a implementar ese mismo sistema en PyMEs de la región. Lo que me diferencia no es solo el conocimiento técnico, sino la forma de aplicarlo: presente en el piso, trabajando con el equipo, entendiendo la operación desde adentro antes de proponer cualquier cambio.</p>
-      <p>Hoy elijo trabajar exclusivamente con dueños y directores que quieren profesionalizar su operación para sostener el crecimiento, sin que todo dependa de su presencia constante.</p>
-      <p>Mi enfoque es práctico y metódico. No entrego diagnósticos: me quedo en el proceso hasta que el equipo puede solo.</p>
+    </div>
+    <div class="sobre-txt">
+      <div><p>Soy Ingeniero Industrial con más de 15 años en la industria. Pasé una década dentro de Toyota Argentina trabajando codo a codo con sectores de manufactura e ingeniería — con proyectos en Japón y Tailandia — antes de dedicarme a implementar ese mismo sistema en PyMEs de la región. Lo que me diferencia no es solo el conocimiento técnico, sino la forma de aplicarlo: presente en el piso, trabajando con el equipo, entendiendo la operación desde adentro antes de proponer cualquier cambio.</p></div>
+      <div><p>Hoy elijo trabajar exclusivamente con dueños y directores que quieren profesionalizar su operación para sostener el crecimiento, sin que todo dependa de su presencia constante.</p>
+      <p>Mi enfoque es práctico y metódico. No entrego diagnósticos: me quedo en el proceso hasta que el equipo puede solo.</p></div>
       <div class="vals">
         <div class="val"><span class="val-dot"></span><span>Respeto por las personas</span></div>
         <div class="val"><span class="val-dot"></span><span>Honestidad por encima de todo</span></div>
